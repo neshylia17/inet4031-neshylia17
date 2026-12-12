@@ -27,3 +27,6 @@ This deletes the database volume along with everything else.
 
 ## Known limitation
 `terraform.tfstate` holds the database password and the Flask secret key in plain text. It is gitignored, not encrypted.
+
+## Note on db.tf
+On my VM, AppArmor denied Postgres's signals (`apparmor="DENIED" operation="signal"` in `dmesg`), so the standard db Deployment never became ready. My `db.tf` therefore adds an init container that fixes volume ownership, a pod security context (user 999), and an AppArmor "unconfined" annotation on the db container. The rest matches the lab.
