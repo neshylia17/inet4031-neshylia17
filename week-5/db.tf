@@ -13,7 +13,6 @@ resource "kubernetes_persistent_volume_claim_v1" "db_data" {
     }
   }
 
-  # k3s only creates the volume once a pod uses the claim, so do not wait for it to bind here.
   wait_until_bound = false
 }
 
@@ -36,10 +35,32 @@ resource "kubernetes_deployment_v1" "db" {
 
     template {
       metadata {
-        labels = { app = "db" }
+        labels      = { app = "db" }
+        annotations = { "container.apparmor.security.beta.kubernetes.io/db" = "unconfined" }
       }
 
       spec {
+        security_context {
+          run_as_user  = 999
+          run_as_group = 999
+          fs_group     = 999
+        }
+
+        init_container {
+          name    = "fix-permissions"
+          image   = "busybox:1.36"
+          command = ["sh", "-c", "chown -R 999:999 /var/lib/postgresql/data && chmod 700 /var/lib/postgresql/data"]
+
+          security_context {
+            run_as_user = 0
+          }
+
+          volume_mount {
+            name       = "db-data"
+            mount_path = "/var/lib/postgresql/data"
+          }
+        }
+
         container {
           name  = "db"
           image = "postgres:16"
