@@ -37,4 +37,4 @@ jobs:
       - name: Trivy misconfiguration scan (HIGH and CRITICAL block)
         run: |
           docker run --rm -v "$PWD":/work aquasec/trivy:latest \
-            config --exit-code 1 --severity HIGH,CRITICAL /work/week-5
+            config --exit-code 1 --severity HIGH,CRITICAL /work
