@@ -25,7 +25,7 @@ resource "kubernetes_deployment_v1" "web" {
 
         container {
           name              = "web"
-          image             = "docker.io/library/week-4-web:v1.0.0"
+          image             = "docker.io/library/week-4-web:v1.1.0"
           image_pull_policy = "IfNotPresent"
 
           port {
