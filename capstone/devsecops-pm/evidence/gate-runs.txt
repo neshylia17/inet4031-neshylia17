@@ -4,3 +4,55 @@ security scan	pass	28s	https://github.com/neshylia17/inet4031-neshylia17/actions
 shell script lint	pass	4s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777398/job/151389739336	
 tofu fmt and validate	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777287/job/151389736094	
 trivy config scan	pass	15s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777398/job/151389738660	
+dockerfile lint	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169231/job/151390980445	
+k6 health threshold	pass	1m0s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169546/job/151390981127	
+render the Prometheus chart	pass	7s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169295/job/151390980471	
+security scan	pass	28s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169295/job/151390980519	
+shell script lint	pass	4s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169231/job/151390980981	
+tofu fmt and validate	pass	8s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169295/job/151390980256	
+trivy config scan	pass	16s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211169231/job/151390980760	
+
+## Bad PRs (expected red)
+--- PR #22 ---
+shell script lint	fail	5s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429452/job/151391812489	
+dockerfile lint	pass	5s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429452/job/151391812500	
+k6 health threshold	pass	1m6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429494/job/151391812293	
+render the Prometheus chart	pass	9s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429564/job/151391813047	
+security scan	pass	26s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429564/job/151391812802	
+tofu fmt and validate	pass	7s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429564/job/151391813176	
+trivy config scan	pass	15s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211429452/job/151391812188	
+--- PR #23 ---
+dockerfile lint	fail	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444771/job/151391861821	
+k6 health threshold	pass	1m4s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444774/job/151391861638	
+render the Prometheus chart	pass	8s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444671/job/151391861261	
+security scan	pass	28s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444671/job/151391861624	
+shell script lint	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444771/job/151391861888	
+tofu fmt and validate	pass	15s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444671/job/151391861551	
+trivy config scan	pass	14s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211444771/job/151391861521	
+--- PR #24 ---
+security scan	fail	28s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652200/job/151392504004	
+dockerfile lint	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652237/job/151392503556	
+fmt and validate	pass	12s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652149/job/151392503335	
+k6 health threshold	pass	56s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652087/job/151392502939	
+render the Prometheus chart	pass	15s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652200/job/151392503873	
+shell script lint	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652237/job/151392503883	
+tofu fmt and validate	pass	8s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652200/job/151392503445	
+trivy config scan	pass	9s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49211652237/job/151392503789	
+
+## PR #21 after Trivy tuning and non-root fix
+dockerfile lint	pass	7s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091968/job/151397148011	
+k6 health threshold	pass	56s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091936/job/151397147857	
+render the Prometheus chart	pass	9s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091989/job/151397148249	
+security scan	pass	26s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091989/job/151397147885	
+shell script lint	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091968/job/151397147962	
+tofu fmt and validate	pass	9s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091989/job/151397148180	
+trivy config scan	pass	13s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213091968/job/151397147663	
+
+## Bad PR #26 (Trivy and Hadolint red)
+dockerfile lint	fail	7s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845502/job/151399575096	
+trivy config scan	fail	7s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845502/job/151399575101	
+k6 health threshold	pass	52s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845480/job/151399574708	
+render the Prometheus chart	pass	17s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845544/job/151399575013	
+security scan	pass	28s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845544/job/151399574825	
+shell script lint	pass	4s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845502/job/151399574787	
+tofu fmt and validate	pass	7s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49213845544/job/151399574627	
