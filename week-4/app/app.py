@@ -48,7 +48,7 @@ init_db()
 
 @app.route("/health")
 def health():
-    return {"status": "ok"}
+    return {"status": "ok", "version": "v1.1.0"}
 
 
 @app.route("/")
