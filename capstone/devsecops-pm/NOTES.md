@@ -35,3 +35,6 @@ pre-commit run --all-files
 
 ## k6 gate (why it is new)
 Week 10 smoke test checks `/` with p95 < 500 ms. The new gate `k6 health threshold` checks `/health` with p95 < 200 ms and under 1% errors, because probes and rebuild checks depend on that endpoint. It has no paths filter, so it runs on every PR and could be promoted later.
+
+## Trivy false alarm (discussion answer)
+Trivy first scanned the whole repo and failed on PR #21 because of findings in superseded week-3 and week-4 files. The live code in week-5 had 0 findings. I narrowed the scan to deployed code and kept week-4/app/Dockerfile in scope because the running image is built from it.
