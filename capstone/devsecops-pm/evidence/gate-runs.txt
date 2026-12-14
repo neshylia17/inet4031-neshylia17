@@ -1,0 +1,6 @@
+dockerfile lint	pass	8s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777398/job/151389741417	
+render the Prometheus chart	pass	10s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777287/job/151389735644	
+security scan	pass	28s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777287/job/151389739262	
+shell script lint	pass	4s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777398/job/151389739336	
+tofu fmt and validate	pass	6s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777287/job/151389736094	
+trivy config scan	pass	15s	https://github.com/neshylia17/inet4031-neshylia17/actions/runs/49210777398/job/151389738660	

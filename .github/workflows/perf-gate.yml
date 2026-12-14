@@ -1,0 +1,42 @@
+name: Performance gate
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  k6-health-threshold:
+    name: k6 health threshold
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create throwaway env file
+        working-directory: week-4
+        run: |
+          {
+            echo "POSTGRES_USER=ci_user"
+            echo "POSTGRES_PASSWORD=$(openssl rand -hex 12)"
+            echo "POSTGRES_DB=ci_db"
+          } > .env
+      - name: Start the stack
+        run: docker compose -f week-4/docker-compose.yml up -d --build
+      - name: Wait for /health
+        run: |
+          for i in $(seq 1 30); do
+            if curl -fs http://localhost:8080/health; then exit 0; fi
+            sleep 2
+          done
+          docker compose -f week-4/docker-compose.yml logs
+          exit 1
+      - name: Install k6
+        run: |
+          curl -fsSL https://github.com/grafana/k6/releases/download/v0.54.0/k6-v0.54.0-linux-amd64.tar.gz | tar -xz
+          sudo install -m 0755 k6-v0.54.0-linux-amd64/k6 /usr/local/bin/k6
+      - name: Run k6 threshold test
+        run: k6 run week-10/health-threshold-test.js
+      - name: Stop the stack
+        if: always()
+        run: docker compose -f week-4/docker-compose.yml down -v

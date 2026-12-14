@@ -32,3 +32,6 @@ pre-commit run --all-files
 - ShellCheck blocks on warning and error only; info notes do not block.
 - yamllint: document-start disabled, line length 160 as warning.
 - No new check becomes required until Week 12 review.
+
+## k6 gate (why it is new)
+Week 10 smoke test checks `/` with p95 < 500 ms. The new gate `k6 health threshold` checks `/health` with p95 < 200 ms and under 1% errors, because probes and rebuild checks depend on that endpoint. It has no paths filter, so it runs on every PR and could be promoted later.
