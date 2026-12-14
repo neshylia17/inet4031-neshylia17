@@ -1,0 +1,21 @@
+Recorded: Mon Dec 14 03:08:58 AM UTC 2026
+--- git ---
+git version 2.53.0
+--- gh ---
+gh version 2.46.0 (2025-12-13 Ubuntu 2.46.0-4)
+--- pre-commit ---
+pre-commit 4.7.0
+--- yamllint ---
+yamllint 1.38.0
+--- shellcheck ---
+version: 0.11.0
+--- hadolint ---
+Haskell Dockerfile Linter 2.16.1
+--- trivy ---
+Version: 0.77.0
+--- k6 ---
+k6 v2.3.0 (commit/e088784614, go1.26.8, linux/arm64)
+--- git-cliff ---
+git-cliff 2.14.2
+--- python ---
+Python 3.14.4

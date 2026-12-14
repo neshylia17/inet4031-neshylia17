@@ -1,0 +1,31 @@
+[WARNING] Unstaged files detected.
+[INFO] Stashing unstaged files to /home/waaku001/.cache/pre-commit/patch1797217830-30228.
+shellcheck...............................................................Failed
+- hook id: shellcheck
+- exit code: 1
+
+In bad-test.sh line 3:
+if [ $1 = "x" ]
+^-- SC1046 (error): Couldn't find 'fi' for this 'if'.
+^-- SC1073 (error): Couldn't parse this if expression. Fix to allow more checks.
+
+
+In bad-test.sh line 5:
+
+^-- SC1047 (error): Expected 'fi' matching previously mentioned 'if'.
+^-- SC1072 (error): Expected 'fi'. Fix any mentioned problems and try again.
+
+For more information:
+  https://www.shellcheck.net/wiki/SC1046 -- Couldn't find 'fi' for this 'if'.
+  https://www.shellcheck.net/wiki/SC1047 -- Expected 'fi' matching previously...
+  https://www.shellcheck.net/wiki/SC1072 -- Expected 'fi'. Fix any mentioned ...
+
+yamllint.................................................................Failed
+- hook id: yamllint
+- exit code: 1
+
+bad-test.yaml
+  2:6       error    syntax error: expected ',' or ']', but got ':' (syntax)
+
+hadolint.............................................(no files to check)Skipped
+[INFO] Restored changes from /home/waaku001/.cache/pre-commit/patch1797217830-30228.

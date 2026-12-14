@@ -1,0 +1,18 @@
+# command: kubectl get pods -A
+# time: Mon Dec 14 03:18:13 AM UTC 2026
+NAMESPACE     NAME                                             READY   STATUS      RESTARTS       AGE
+default       db-7c78669f8f-s7vlw                              1/1     Running     1 (39h ago)    39h
+default       db-exporter-79c48f9f55-7j2ql                     1/1     Running     1 (39h ago)    41h
+default       web-5ffb55454c-j7gdg                             1/1     Running     2 (21m ago)    43h
+kube-system   coredns-577d995dff-zb67c                         1/1     Running     14 (39h ago)   11d
+kube-system   helm-install-gateway-api-crd-s9mzh               0/1     Completed   0              11d
+kube-system   helm-install-traefik-crd-d5f8h                   0/1     Completed   0              11d
+kube-system   helm-install-traefik-d62cw                       0/1     Completed   2 (11d ago)    11d
+kube-system   local-path-provisioner-56c6584955-bptts          1/1     Running     5 (39h ago)    11d
+kube-system   metrics-server-778c4649b4-m46rm                  1/1     Running     15 (39h ago)   11d
+kube-system   svclb-traefik-e75b8f9a-v2fc5                     2/2     Running     10 (39h ago)   11d
+kube-system   traefik-68df944ff7-zcspg                         1/1     Running     12 (39h ago)   11d
+monitoring    prometheus-kube-state-metrics-54dc6d7965-wdrrv   1/1     Running     11 (39h ago)   4d4h
+monitoring    prometheus-prometheus-node-exporter-8qnm8        1/1     Running     10 (39h ago)   4d4h
+monitoring    prometheus-server-85cfcc4c7b-qfg6j               2/2     Running     2 (39h ago)    45h
+# exit code: 0
