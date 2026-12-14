@@ -1,0 +1,5 @@
+# command: kubectl get nodes
+# time: Mon Dec 14 03:18:13 AM UTC 2026
+NAME           STATUS   ROLES           AGE   VERSION
+neshywaakuwa   Ready    control-plane   11d   v1.37.2+k3s1
+# exit code: 0

@@ -33,7 +33,7 @@ spec:
                   key: POSTGRES_PASSWORD
             - name: POSTGRES_USER
               value: incident_app
-          image: postgres:16 
+          image: postgres:16
           name: db
           volumeMounts:
             - mountPath: /var/lib/postgresql/data

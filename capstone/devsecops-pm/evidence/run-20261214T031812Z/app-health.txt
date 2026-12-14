@@ -1,0 +1,4 @@
+# command: bash -c curl -s "http://$(kubectl get service web -o jsonpath="{.spec.clusterIP}"):8080/health"
+# time: Mon Dec 14 03:18:14 AM UTC 2026
+{"status":"ok"}
+# exit code: 0

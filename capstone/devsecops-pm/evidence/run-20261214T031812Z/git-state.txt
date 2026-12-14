@@ -1,0 +1,23 @@
+# command: git log --oneline -20
+# time: Mon Dec 14 03:18:12 AM UTC 2026
+9142afc Merge pull request #19 from neshylia17/performance-tools
+d62c47a Merge pull request #18 from neshylia17/document-week-9
+da7283c Merge pull request #17 from neshylia17/observe-and-backup
+637cf6b Merge pull request #16 from neshylia17/roll-back-and-document
+a0b3591 Merge pull request #15 from neshylia17/rename-volume
+3ab319b Merge pull request #13 from neshylia17/harden-workload
+d9c4a5f feat: add load-test tools and load pg_stat_statements
+792893b docs: add week 9 check script and runbook
+b796727 feat: add database exporter and backup scripts
+fa9266c docs: add week 8 README and the ruleset file
+2456346 Revert "Merge pull request #15 from neshylia17/rename-volume"
+9bd2acd test: rename the database volume claim
+e48db84 feat: harden the workload and move security checks left
+afe46f1 Merge pull request #12 from neshylia17/roll-back-and-document
+7d53800 docs: add week 7 README
+8ce2585 Revert "Merge pull request #10 from neshylia17/scale-and-retention"
+23683a1 Revert "Merge pull request #11 from neshylia17/break-the-gate"
+5427ae9 Merge pull request #11 from neshylia17/break-the-gate
+8726ec5 test: add a badly formatted file
+f620eb0 Merge pull request #10 from neshylia17/scale-and-retention
+# exit code: 0

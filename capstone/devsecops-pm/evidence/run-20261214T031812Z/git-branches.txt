@@ -1,0 +1,23 @@
+# command: git branch -a
+# time: Mon Dec 14 03:18:12 AM UTC 2026
+  master
+* week11-kickoff
+  remotes/origin/HEAD -> origin/master
+  remotes/origin/add-deploy-pipeline
+  remotes/origin/add-dockerfile
+  remotes/origin/add-k8s-manifests
+  remotes/origin/add-monitoring
+  remotes/origin/add-opentofu-config
+  remotes/origin/add-tofu-checks
+  remotes/origin/attack-one
+  remotes/origin/break-the-gate
+  remotes/origin/document-week-9
+  remotes/origin/harden-workload
+  remotes/origin/master
+  remotes/origin/observe-and-backup
+  remotes/origin/performance-tools
+  remotes/origin/rename-volume
+  remotes/origin/roll-back-and-document
+  remotes/origin/scale-and-retention
+  remotes/origin/test-failing-check
+# exit code: 0
