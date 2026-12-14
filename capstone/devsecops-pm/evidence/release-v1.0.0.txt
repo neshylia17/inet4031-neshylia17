@@ -1,0 +1,27 @@
+## Release v1.0.0
+Mon Dec 14 04:51:18 AM UTC 2026
+tag v1.0.0
+Tagger: neshy <waaku001@umn.edu>
+Date:   Mon Dec 14 04:48:26 2026 +0000
+
+v1.0.0: web image runs as non-root user 10001; PR gates added
+
+commit 1b1e40f7d1e8386f98be34a18b75914cc8d26094
+Merge: 0fad7cd ba9f829
+Author: Neshy Waakuwa <waaku001@umn.edu>
+Date:   Sun Dec 13 22:48:18 2026 -0600
+
+    Merge pull request #27 from neshylia17/release-v1.0.0
+    
+    feat: release v1.0.0
+
+For more information on running Prometheus, visit:
+https://prometheus.io/
+2026-12-14 04:50:26 deployed 1b1e40f
+docker.io/library/week-4-web:v1.0.0
+NAME                           READY   STATUS    RESTARTS      AGE
+db-7c78669f8f-s7vlw            1/1     Running   1 (41h ago)   41h
+db-exporter-79c48f9f55-7j2ql   1/1     Running   1 (41h ago)   42h
+web-64f5ff6897-56cg4           1/1     Running   0             75s
+{"status":"ok"}
+
