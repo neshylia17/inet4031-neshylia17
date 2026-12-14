@@ -1,6 +1,6 @@
 # Roadmap
 
-Project board and milestones: (add the link to your GitHub Project board here)
+Work tracking: every change was a pull request (https://github.com/neshylia17/inet4031-neshylia17/pulls?q=is%3Apr), releases are annotated tags (https://github.com/neshylia17/inet4031-neshylia17/tags), and the change list per release is in CHANGELOG.md. I did not create a separate GitHub Project board; the pull request history is my record of who did what and when.
 
 | Milestone | Target date | What Dana gets | Owner | Status |
 |-----------|-------------|----------------|-------|--------|
